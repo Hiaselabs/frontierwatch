@@ -17,3 +17,7 @@ Score nach Hendrycks u. a. und Artificial Analysis (Progress Index), Aufgabenlä
 Eine einzige `index.html`, ohne Build-Schritt und ohne Installation: herunterladen und im Browser öffnen.
 
 Die Modelldaten gibt es auch maschinenlesbar in [`modelle.json`](modelle.json). Die Datei entsteht bei jeder Änderung an `index.html` automatisch (`tools/modelle.js`). Die [KI-Zentrale](https://github.com/Hiaselabs/ki-launcher) prüft damit, welche neuen offenen Modelle es gibt.
+
+## Lizenz
+
+Der Code steht unter der [MIT-Lizenz](LICENSE). Die Schriften in `fonts/` stehen unter der SIL Open Font License.
