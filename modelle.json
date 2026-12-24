@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22",
+ "stand": "2026-12-24",
  "quelle": "https://github.com/Hiaselabs/frontierwatch",
  "hinweis": "score 0–100 wie auf der Seite. geraet: lap ≤ 14 GB, pc ≤ 28, ws ≤ 120, mac ≤ 500, srv darüber. Automatisch aus index.html erzeugt.",
  "modelle": [
@@ -28,6 +28,22 @@
    ]
   },
   {
+   "name": "Kimi K3.2 Flash",
+   "firma": "Moonshot AI",
+   "datum": "2026-12-21",
+   "offen": "angekündigt",
+   "preis": [
+    0.3,
+    1.2
+   ]
+  },
+  {
+   "name": "GPT-Ada",
+   "firma": "OpenAI",
+   "datum": "2026-12-21",
+   "offen": "nein"
+  },
+  {
    "name": "Gemini Helium",
    "firma": "Google",
    "datum": "2026-12-18",
@@ -44,10 +60,59 @@
    "firma": "Meta",
    "datum": "2026-12-18",
    "offen": "ja",
+   "score": 70.1,
+   "pi": 323,
    "index_v5": 34,
    "gb_4bit": 16.8,
    "geraet": "pc",
    "parameter": "30 Mrd."
+  },
+  {
+   "name": "Mistral 5 Flash",
+   "firma": "Mistral AI",
+   "datum": "2026-12-17",
+   "offen": "ja",
+   "score": 71.8,
+   "pi": 330,
+   "index_v5": 40,
+   "gb_4bit": 258,
+   "geraet": "mac",
+   "parameter": "422 Mrd. (24 Mrd. aktiv)",
+   "preis": [
+    0.21,
+    0.6
+   ]
+  },
+  {
+   "name": "Mistral 5 Nano",
+   "firma": "Mistral AI",
+   "datum": "2026-12-17",
+   "offen": "ja",
+   "score": 70.3,
+   "pi": 324,
+   "index_v5": 36,
+   "gb_4bit": 63.3,
+   "geraet": "ws",
+   "parameter": "95 Mrd. (7 Mrd. aktiv)",
+   "preis": [
+    0.105,
+    0.3
+   ]
+  },
+  {
+   "name": "DeepSeek V4.1 Flash 1214",
+   "firma": "DeepSeek",
+   "datum": "2026-12-14",
+   "offen": "ja",
+   "score": 72.5,
+   "pi": 333,
+   "index_v5": 41,
+   "geraet": "mac",
+   "parameter": "552 Mrd. (16 Mrd. aktiv), dazu Engram-Speicher",
+   "preis": [
+    0.15,
+    0.6
+   ]
   },
   {
    "name": "GPT-6.3 Astra",
@@ -124,11 +189,13 @@
    "name": "GLM-5.4",
    "firma": "Zhipu (Z.ai)",
    "datum": "2026-11-23",
-   "offen": "angekündigt",
+   "offen": "ja",
    "score": 71.7,
    "pi": 329.7,
    "index_v5": 42,
-   "parameter": "750 Mrd. (Schleifen-Architektur)",
+   "gb_4bit": 377,
+   "geraet": "mac",
+   "parameter": "754 Mrd. (Schleifen-Architektur)",
    "preis": [
     1.4,
     4.4
@@ -346,7 +413,7 @@
    "datum": "2026-09-30",
    "offen": "nein",
    "score": 75.3,
-   "pi": 344.9,
+   "pi": 344.8,
    "index_v5": 51,
    "preis": [
     4,
