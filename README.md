@@ -15,3 +15,5 @@ Ein Lagebild für Frontier-KI auf einer einzigen Seite: Welche Modelle gerade vo
 Score nach Hendrycks u. a. und Artificial Analysis (Progress Index), Aufgabenlängen von METR, dazu Epoch AI, Anthropic Economic Index u. a. Alle Quellen stehen auf der Seite unter „Quellen & Methode“. Stufen und Prognosen sind eigene Einordnungen.
 
 Eine einzige `index.html`, ohne Build-Schritt und ohne Installation: herunterladen und im Browser öffnen.
+
+Die Modelldaten gibt es auch maschinenlesbar in [`modelle.json`](modelle.json). Die Datei entsteht bei jeder Änderung an `index.html` automatisch (`tools/modelle.js`). Die [KI-Zentrale](https://github.com/Hiaselabs/ki-launcher) prüft damit, welche neuen offenen Modelle es gibt.

@@ -1,0 +1,25 @@
+name: modelle.json
+# Erneuert modelle.json, sobald sich index.html auf main ändert.
+on:
+  push:
+    branches: ['main']
+    paths: ['index.html', 'tools/modelle.js', '.github/workflows/modelle.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: modelle
+jobs:
+  modelle:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Erzeugen und speichern
+        run: |
+          node tools/modelle.js
+          git add modelle.json
+          git diff --cached --quiet && { echo "Nichts Neues"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "modelle.json aus index.html erneuert"
+          git push || { git pull --rebase && git push; }

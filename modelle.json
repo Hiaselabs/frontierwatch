@@ -1,0 +1,928 @@
+{
+ "stand": "2026-12-22",
+ "quelle": "https://github.com/Hiaselabs/frontierwatch",
+ "hinweis": "score 0–100 wie auf der Seite. geraet: lap ≤ 14 GB, pc ≤ 28, ws ≤ 120, mac ≤ 500, srv darüber. Automatisch aus index.html erzeugt.",
+ "modelle": [
+  {
+   "name": "Claude Opus 5.6",
+   "firma": "Anthropic",
+   "datum": "2026-12-21",
+   "offen": "nein",
+   "score": 80.5,
+   "pi": 366.8,
+   "preis": [
+    4,
+    20
+   ]
+  },
+  {
+   "name": "Claude Sonnet 5.6",
+   "firma": "Anthropic",
+   "datum": "2026-12-21",
+   "offen": "nein",
+   "score": 78.5,
+   "pi": 358.5,
+   "preis": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Gemini Helium",
+   "firma": "Google",
+   "datum": "2026-12-18",
+   "offen": "nein",
+   "score": 77.1,
+   "pi": 352.3,
+   "preis": [
+    1.5,
+    7.5
+   ]
+  },
+  {
+   "name": "Muse Glimmer 1.5",
+   "firma": "Meta",
+   "datum": "2026-12-18",
+   "offen": "ja",
+   "index_v5": 34,
+   "gb_4bit": 16.8,
+   "geraet": "pc",
+   "parameter": "30 Mrd."
+  },
+  {
+   "name": "GPT-6.3 Astra",
+   "firma": "OpenAI",
+   "datum": "2026-12-11",
+   "offen": "nein",
+   "score": 81,
+   "pi": 368.9,
+   "index_v5": 64,
+   "preis": [
+    8,
+    40
+   ]
+  },
+  {
+   "name": "Ling 3.2 Flash",
+   "firma": "inclusionAI (Ant Group)",
+   "datum": "2026-12-07",
+   "offen": "ja",
+   "score": 69.4,
+   "pi": 320,
+   "index_v5": 33,
+   "gb_4bit": 314,
+   "geraet": "mac",
+   "parameter": "560 Mrd. (25 Mrd. aktiv)"
+  },
+  {
+   "name": "Qwen4-35B-A3B",
+   "firma": "Alibaba",
+   "datum": "2026-12-04",
+   "offen": "ja",
+   "score": 65.8,
+   "pi": 305,
+   "index_v5": 25,
+   "gb_4bit": 35,
+   "geraet": "ws",
+   "parameter": "35 Mrd. (3 Mrd. aktiv)",
+   "preis": [
+    0.06,
+    0.36
+   ]
+  },
+  {
+   "name": "MiniMax M4",
+   "firma": "MiniMax",
+   "datum": "2026-12-03",
+   "offen": "angekündigt",
+   "score": 73.9,
+   "pi": 339,
+   "index_v5": 47,
+   "parameter": "2,74 Bio. (66 Mrd. aktiv)",
+   "preis": [
+    0.8,
+    3.1
+   ]
+  },
+  {
+   "name": "Amazon Ergo",
+   "firma": "Amazon",
+   "datum": "2026-12-01",
+   "offen": "ja",
+   "score": 70.8,
+   "pi": 326,
+   "index_v5": 38,
+   "gb_4bit": 626,
+   "geraet": "srv",
+   "parameter": "1,1 Bio. (55 Mrd. aktiv)",
+   "preis": [
+    1,
+    3
+   ]
+  },
+  {
+   "name": "GLM-5.4",
+   "firma": "Zhipu (Z.ai)",
+   "datum": "2026-11-23",
+   "offen": "angekündigt",
+   "score": 71.7,
+   "pi": 329.7,
+   "index_v5": 42,
+   "parameter": "750 Mrd. (Schleifen-Architektur)",
+   "preis": [
+    1.4,
+    4.4
+   ]
+  },
+  {
+   "name": "Inkling 2 Mini",
+   "firma": "Thinking Machines",
+   "datum": "2026-11-20",
+   "offen": "ja",
+   "score": 64.6,
+   "pi": 300,
+   "index_v5": 20,
+   "gb_4bit": 17.4,
+   "geraet": "pc"
+  },
+  {
+   "name": "Gemini 4 Neon",
+   "firma": "Google",
+   "datum": "2026-11-18",
+   "offen": "nein",
+   "score": 78.6,
+   "pi": 358.9,
+   "index_v5": 62,
+   "preis": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "GPT-6.2 Astra",
+   "firma": "OpenAI",
+   "datum": "2026-11-17",
+   "offen": "nein",
+   "score": 79.5,
+   "pi": 362.5,
+   "index_v5": 62.2,
+   "preis": [
+    8,
+    40
+   ]
+  },
+  {
+   "name": "GPT-6.2 Sol",
+   "firma": "OpenAI",
+   "datum": "2026-11-17",
+   "offen": "nein",
+   "score": 77.6,
+   "pi": 354.6,
+   "index_v5": 57,
+   "preis": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Qwen4 Max",
+   "firma": "Alibaba",
+   "datum": "2026-11-16",
+   "offen": "nein",
+   "score": 72.8,
+   "pi": 334.2,
+   "index_v5": 43,
+   "parameter": "2,4 Bio. (71 Mrd. aktiv)",
+   "preis": [
+    1.5,
+    4.5
+   ]
+  },
+  {
+   "name": "Gemini 4 Hydrogen",
+   "firma": "Google",
+   "datum": "2026-11-12",
+   "offen": "nein",
+   "score": 75.7,
+   "pi": 346.7,
+   "index_v5": 54,
+   "preis": [
+    1.5,
+    7.5
+   ]
+  },
+  {
+   "name": "Claude Fable 5.2",
+   "firma": "Anthropic",
+   "datum": "2026-11-09",
+   "offen": "nein",
+   "score": 80.4,
+   "pi": 366.4,
+   "index_v5": 65,
+   "preis": [
+    8,
+    40
+   ]
+  },
+  {
+   "name": "Tencent Hy4",
+   "firma": "Tencent",
+   "datum": "2026-11-04",
+   "offen": "ja",
+   "score": 70.8,
+   "pi": 326,
+   "index_v5": 35,
+   "gb_4bit": 433,
+   "geraet": "mac",
+   "parameter": "770 Mrd. (49 Mrd. aktiv)",
+   "preis": [
+    0.834,
+    2.501
+   ]
+  },
+  {
+   "name": "Gemini 4 Carbon",
+   "firma": "Google",
+   "datum": "2026-10-28",
+   "offen": "nein",
+   "score": 77.3,
+   "pi": 353.4,
+   "index_v5": 60,
+   "preis": [
+    4,
+    20
+   ]
+  },
+  {
+   "name": "GPT-6.1 Terra",
+   "firma": "OpenAI",
+   "datum": "2026-10-26",
+   "offen": "nein",
+   "score": 75.6,
+   "pi": 346.1,
+   "index_v5": 51,
+   "preis": [
+    1,
+    5
+   ]
+  },
+  {
+   "name": "Kimi K3.1 Pro",
+   "firma": "Moonshot AI",
+   "datum": "2026-10-23",
+   "offen": "ja",
+   "score": 73.5,
+   "pi": 337.2,
+   "index_v5": 47,
+   "gb_4bit": 1560,
+   "geraet": "srv",
+   "parameter": "2,8 Bio. (104 Mrd. aktiv)",
+   "preis": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Muse Spark Open",
+   "firma": "Meta",
+   "datum": "2026-10-15",
+   "offen": "ja",
+   "score": 66.5,
+   "pi": 307.7,
+   "index_v5": 25,
+   "gb_4bit": 457,
+   "geraet": "mac",
+   "parameter": "816 Mrd. (42 Mrd. aktiv)",
+   "preis": [
+    1.25,
+    4.15
+   ]
+  },
+  {
+   "name": "Muse Wonder",
+   "firma": "Meta",
+   "datum": "2026-10-12",
+   "offen": "nein",
+   "score": 73,
+   "pi": 335.2,
+   "index_v5": 44,
+   "preis": [
+    4,
+    20
+   ]
+  },
+  {
+   "name": "Claude Haiku 5.5",
+   "firma": "Anthropic",
+   "datum": "2026-10-07",
+   "offen": "nein",
+   "score": 70.9,
+   "pi": 326.3,
+   "index_v5": 37,
+   "preis": [
+    0.1,
+    0.5
+   ]
+  },
+  {
+   "name": "Mistral Large 4",
+   "firma": "Mistral AI",
+   "datum": "2026-10-06",
+   "offen": "ja",
+   "score": 67.2,
+   "pi": 311,
+   "index_v5": 26,
+   "gb_4bit": 588,
+   "geraet": "srv",
+   "parameter": "1,05 Bio. (52 Mrd. aktiv)",
+   "preis": [
+    0.7,
+    2.1
+   ]
+  },
+  {
+   "name": "Gemini 4 Argon",
+   "firma": "Google",
+   "datum": "2026-09-30",
+   "offen": "nein",
+   "score": 75.3,
+   "pi": 344.9,
+   "index_v5": 51,
+   "preis": [
+    4,
+    20
+   ]
+  },
+  {
+   "name": "Claude Sonnet 5.5",
+   "firma": "Anthropic",
+   "datum": "2026-09-28",
+   "offen": "nein",
+   "score": 76.6,
+   "pi": 350.5,
+   "index_v5": 55,
+   "preis": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "GPT-6 Luna",
+   "firma": "OpenAI",
+   "datum": "2026-09-22",
+   "offen": "nein",
+   "score": 68.5,
+   "pi": 316.1,
+   "index_v5": 28,
+   "preis": [
+    0.1,
+    0.5
+   ]
+  },
+  {
+   "name": "Claude Opus 5.5",
+   "firma": "Anthropic",
+   "datum": "2026-09-22",
+   "offen": "nein",
+   "score": 77.5,
+   "pi": 353.9,
+   "index_v5": 59,
+   "preis": [
+    4,
+    20
+   ]
+  },
+  {
+   "name": "MiMo-V2.6-Pro",
+   "firma": "Xiaomi",
+   "datum": "2026-09-22",
+   "offen": "ja",
+   "score": 69.1,
+   "pi": 319,
+   "index_v5": 30,
+   "gb_4bit": 560,
+   "geraet": "srv",
+   "parameter": "1,02 Bio. (42 Mrd. aktiv)",
+   "preis": [
+    0.435,
+    0.87
+   ]
+  },
+  {
+   "name": "Grok 4.7",
+   "firma": "SpaceXAI (ehem. xAI)",
+   "datum": "2026-09-21",
+   "offen": "nein",
+   "score": 69.5,
+   "pi": 320.5,
+   "index_v5": 35,
+   "preis": [
+    2,
+    6
+   ]
+  },
+  {
+   "name": "DeepSeek V4.1 Flash",
+   "firma": "DeepSeek",
+   "datum": "2026-09-10",
+   "offen": "ja",
+   "score": 69.6,
+   "pi": 321,
+   "index_v5": 32,
+   "gb_4bit": 335,
+   "geraet": "mac",
+   "parameter": "ca. 750 Mrd. inkl. Engram-Speicher (16 Mrd. aktiv)",
+   "preis": [
+    0.15,
+    0.6
+   ]
+  },
+  {
+   "name": "GPT-6 Astra",
+   "firma": "OpenAI",
+   "datum": "2026-09-03",
+   "offen": "nein",
+   "score": 76.9,
+   "pi": 351.4,
+   "index_v5": 56.9,
+   "preis": [
+    10,
+    50
+   ]
+  },
+  {
+   "name": "Claude Fable 5.1",
+   "firma": "Anthropic",
+   "datum": "2026-09-01",
+   "offen": "nein",
+   "score": 74.9,
+   "pi": 343,
+   "index_v5": 49.3,
+   "preis": [
+    10,
+    50
+   ]
+  },
+  {
+   "name": "GLM-5.3",
+   "firma": "Zhipu (Z.ai)",
+   "datum": "2026-08-18",
+   "offen": "ja",
+   "score": 69.4,
+   "pi": 319.9,
+   "index_v5": 32,
+   "preis": [
+    1.4,
+    4.4
+   ]
+  },
+  {
+   "name": "Claude Opus 5",
+   "firma": "Anthropic",
+   "datum": "2026-07-24",
+   "offen": "nein",
+   "score": 72.9,
+   "pi": 334.8,
+   "index_v5": 44.2,
+   "preis": [
+    5,
+    25
+   ]
+  },
+  {
+   "name": "Kimi K3",
+   "firma": "Moonshot AI",
+   "datum": "2026-07-16",
+   "offen": "ja",
+   "score": 69.4,
+   "pi": 319.9,
+   "gb_4bit": 1568,
+   "geraet": "srv",
+   "parameter": "2,8 Bio."
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "firma": "OpenAI",
+   "datum": "2026-07-09",
+   "offen": "nein",
+   "score": 72.2,
+   "pi": 332
+  },
+  {
+   "name": "Claude Fable 5",
+   "firma": "Anthropic",
+   "datum": "2026-06-09",
+   "offen": "nein",
+   "score": 71.8,
+   "pi": 330.3,
+   "preis": [
+    10,
+    50
+   ]
+  },
+  {
+   "name": "Claude Opus 4.8",
+   "firma": "Anthropic",
+   "datum": "2026-05-28",
+   "offen": "nein",
+   "score": 68.8,
+   "pi": 317.4,
+   "preis": [
+    5,
+    25
+   ]
+  },
+  {
+   "name": "Gemini 3.5 Flash",
+   "firma": "Google",
+   "datum": "2026-05-19",
+   "offen": "nein",
+   "score": 65.7,
+   "pi": 304.5
+  },
+  {
+   "name": "DeepSeek V4 Pro",
+   "firma": "DeepSeek",
+   "datum": "2026-04-24",
+   "offen": "ja",
+   "score": 66.7,
+   "pi": 308.9,
+   "index_v5": 23,
+   "gb_4bit": 896,
+   "geraet": "srv",
+   "parameter": "1,6 Bio. (49 Mrd. aktiv)",
+   "preis": [
+    0.66,
+    1.98
+   ]
+  },
+  {
+   "name": "GPT-5.5",
+   "firma": "OpenAI",
+   "datum": "2026-04-23",
+   "offen": "nein",
+   "score": 69.4,
+   "pi": 320,
+   "preis": [
+    5,
+    30
+   ]
+  },
+  {
+   "name": "Claude Opus 4.7",
+   "firma": "Anthropic",
+   "datum": "2026-04-16",
+   "offen": "nein",
+   "score": 67.3,
+   "pi": 311.3,
+   "preis": [
+    5,
+    25
+   ]
+  },
+  {
+   "name": "Muse Spark",
+   "firma": "Meta",
+   "datum": "2026-04-08",
+   "offen": "nein",
+   "score": 62,
+   "pi": 289.1
+  },
+  {
+   "name": "Claude Mythos",
+   "firma": "Anthropic",
+   "datum": "2026-04-07",
+   "offen": "nein",
+   "preis": [
+    8,
+    40
+   ]
+  },
+  {
+   "name": "Gemma 4 31B",
+   "firma": "Google",
+   "datum": "2026-04-02",
+   "offen": "ja",
+   "score": 53.4,
+   "pi": 253,
+   "gb_4bit": 21.2,
+   "geraet": "pc",
+   "parameter": "31 Mrd."
+  },
+  {
+   "name": "GPT-5.4",
+   "firma": "OpenAI",
+   "datum": "2026-03-05",
+   "offen": "nein",
+   "score": 66.8,
+   "pi": 309.2,
+   "preis": [
+    2.5,
+    15
+   ]
+  },
+  {
+   "name": "Gemini 3.1 Pro",
+   "firma": "Google",
+   "datum": "2026-02-19",
+   "offen": "nein",
+   "score": 64.3,
+   "pi": 298.7,
+   "preis": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Qwen3.5",
+   "firma": "Alibaba",
+   "datum": "2026-02-16",
+   "offen": "ja",
+   "score": 57.8,
+   "pi": 271.5,
+   "gb_4bit": 222.3,
+   "geraet": "mac",
+   "parameter": "397 Mrd. (17 Mrd. aktiv); u. a. 9 Mrd."
+  },
+  {
+   "name": "GLM-5",
+   "firma": "Zhipu (Z.ai)",
+   "datum": "2026-02-11",
+   "offen": "ja",
+   "score": 59.9,
+   "pi": 280.1,
+   "gb_4bit": 416.6,
+   "geraet": "mac",
+   "parameter": "744 Mrd. (40 Mrd. aktiv)",
+   "preis": [
+    1,
+    3.2
+   ]
+  },
+  {
+   "name": "GPT-5.3 Codex",
+   "firma": "OpenAI",
+   "datum": "2026-02-05",
+   "offen": "nein",
+   "score": 64.8,
+   "pi": 300.8,
+   "preis": [
+    1.75,
+    14
+   ]
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "firma": "Anthropic",
+   "datum": "2026-02-05",
+   "offen": "nein",
+   "score": 63.5,
+   "pi": 295.2,
+   "preis": [
+    5,
+    25
+   ]
+  },
+  {
+   "name": "Gemini 3 Flash",
+   "firma": "Google",
+   "datum": "2025-12-17",
+   "offen": "nein",
+   "score": 62,
+   "pi": 289,
+   "preis": [
+    0.5,
+    3
+   ]
+  },
+  {
+   "name": "GPT-5.2",
+   "firma": "OpenAI",
+   "datum": "2025-12-11",
+   "offen": "nein",
+   "score": 63.4,
+   "pi": 295,
+   "preis": [
+    1.75,
+    14
+   ]
+  },
+  {
+   "name": "Claude Opus 4.5",
+   "firma": "Anthropic",
+   "datum": "2025-11-24",
+   "offen": "nein",
+   "score": 60.7,
+   "pi": 283.6,
+   "preis": [
+    5,
+    25
+   ]
+  },
+  {
+   "name": "Gemini 3 Pro",
+   "firma": "Google",
+   "datum": "2025-11-18",
+   "offen": "nein",
+   "score": 62.2,
+   "pi": 290,
+   "preis": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Claude Sonnet 4.5",
+   "firma": "Anthropic",
+   "datum": "2025-09-29",
+   "offen": "nein",
+   "score": 55.5,
+   "pi": 261.8,
+   "preis": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "GPT-5",
+   "firma": "OpenAI",
+   "datum": "2025-08-07",
+   "offen": "nein",
+   "score": 57.7,
+   "pi": 271,
+   "preis": [
+    1.25,
+    10
+   ]
+  },
+  {
+   "name": "gpt-oss-120b",
+   "firma": "OpenAI",
+   "datum": "2025-08-05",
+   "offen": "ja",
+   "score": 50.3,
+   "pi": 240,
+   "index_v5": 4,
+   "gb_4bit": 60.8,
+   "geraet": "ws",
+   "parameter": "117 Mrd. (5,1 Mrd. aktiv)"
+  },
+  {
+   "name": "gpt-oss-20b",
+   "firma": "OpenAI",
+   "datum": "2025-08-05",
+   "offen": "ja",
+   "score": 45,
+   "pi": 217.8,
+   "gb_4bit": 12.8,
+   "geraet": "lap",
+   "parameter": "21 Mrd. (3,6 Mrd. aktiv)"
+  },
+  {
+   "name": "Kimi K2",
+   "firma": "Moonshot AI",
+   "datum": "2025-07-11",
+   "offen": "ja",
+   "score": 43.6,
+   "pi": 211.9,
+   "gb_4bit": 560,
+   "geraet": "srv",
+   "parameter": "1 Bio. (32 Mrd. aktiv)",
+   "preis": [
+    0.6,
+    2.5
+   ]
+  },
+  {
+   "name": "Grok 4",
+   "firma": "xAI",
+   "datum": "2025-07-09",
+   "offen": "nein",
+   "score": 55.5,
+   "pi": 261.9,
+   "preis": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "Claude Opus 4",
+   "firma": "Anthropic",
+   "datum": "2025-05-22",
+   "offen": "nein",
+   "score": 48.9,
+   "pi": 233.9,
+   "preis": [
+    15,
+    75
+   ]
+  },
+  {
+   "name": "Qwen3",
+   "firma": "Alibaba",
+   "datum": "2025-04-28",
+   "offen": "ja",
+   "score": 42.9,
+   "pi": 208.9,
+   "gb_4bit": 131.6,
+   "geraet": "mac",
+   "parameter": "235 Mrd. (22 Mrd. aktiv); Familie ab 0,6 Mrd."
+  },
+  {
+   "name": "o3",
+   "firma": "OpenAI",
+   "datum": "2025-04-16",
+   "offen": "nein",
+   "score": 54.6,
+   "pi": 257.9,
+   "preis": [
+    10,
+    40
+   ]
+  },
+  {
+   "name": "Llama 4",
+   "firma": "Meta",
+   "datum": "2025-04-05",
+   "offen": "ja",
+   "score": 36.8,
+   "pi": 183.3,
+   "gb_4bit": 224,
+   "geraet": "mac",
+   "parameter": "400 Mrd. (17 Mrd. aktiv; Maverick)"
+  },
+  {
+   "name": "Gemini 2.5 Pro",
+   "firma": "Google",
+   "datum": "2025-03-25",
+   "offen": "nein",
+   "score": 51.5,
+   "pi": 245.1,
+   "preis": [
+    1.25,
+    10
+   ]
+  },
+  {
+   "name": "GPT-4.5",
+   "firma": "OpenAI",
+   "datum": "2025-02-27",
+   "offen": "nein",
+   "preis": [
+    75,
+    150
+   ]
+  },
+  {
+   "name": "Claude 3.7 Sonnet",
+   "firma": "Anthropic",
+   "datum": "2025-02-24",
+   "offen": "nein",
+   "score": 42.4,
+   "pi": 206.7,
+   "preis": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "Grok 3",
+   "firma": "xAI",
+   "datum": "2025-02-17",
+   "offen": "nein",
+   "score": 39.6,
+   "pi": 195.1,
+   "preis": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "o3-mini",
+   "firma": "OpenAI",
+   "datum": "2025-01-31",
+   "offen": "nein",
+   "score": 45.6,
+   "pi": 220,
+   "preis": [
+    1.1,
+    4.4
+   ]
+  },
+  {
+   "name": "DeepSeek-R1",
+   "firma": "DeepSeek",
+   "datum": "2025-01-20",
+   "offen": "ja",
+   "score": 43,
+   "pi": 209,
+   "gb_4bit": 375.8,
+   "geraet": "mac",
+   "parameter": "671 Mrd. (37 Mrd. aktiv)",
+   "preis": [
+    0.55,
+    2.19
+   ]
+  }
+ ]
+}
