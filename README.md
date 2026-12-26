@@ -6,13 +6,15 @@ Ein Lagebild für Frontier-KI auf einer einzigen Seite: Welche Modelle gerade vo
 
 - **Überblick** – eine Skala für alles: Score 0–100, übersetzt in sieben Berufsstufen (Nachschlagewerk, Praktikant:in, Azubi, Junior, Entwickler:in, Senior, Team) nach der Aufgabenlänge, die eine KI allein schafft. Mit Regler, den stärksten Modellen und dem Komplettverlauf von GPT-2 bis heute als abspielbare Zeitreise.
 - **Modelle** – rund 100 wichtige Modelle seit 2018 (inkl. ChatGPT/GPT-3.5), sortierbar nach Stärke oder Jahr, jedes zum Aufklappen; weitere wenig bekannte per Schalter.
+- **Roboter** – humanoide Roboter: Score 0–100, Hersteller im Vergleich, Stückzahlen, Autonomie, Preise, Prognose bis 2035 und Rechner für die Roboterstunde.
+- **Autonomes Fahren** – Robotaxis, Lkw und Assistenzsysteme: Score 0–100, Flotten, Level, Kosten, Lage in Deutschland, Prognose bis 2035 und Vergleich mit dem eigenen Auto.
 - **Offline** – welche offenen Modelle auf Laptop, PC, Workstation, Mac Studio oder Server laufen und wie weit sie hinter der Spitze liegen.
 - **Arbeit** und **Aufsicht** – wo KI in Berufen schon eingesetzt wird und wie weit die Kontrolle ist (Vergleich mit der Atom-Ära).
-- Unter „Mehr“: Rechenleistung, Engpässe, Störungen, Was-wäre-wenn-Simulator, Preise, Ausblick, Quellen & Methode.
+- Unter „Mehr“: Drohnen & Lieferroboter, Medizin & Forschung, Rechenleistung, Engpässe, Störungen, Was-wäre-wenn-Simulator, Preise, Ausblick, Quellen & Methode.
 
 ## Daten
 
-Score nach Hendrycks u. a. und Artificial Analysis (Progress Index), Aufgabenlängen von METR, dazu Epoch AI, Anthropic Economic Index u. a. Alle Quellen stehen auf der Seite unter „Quellen & Methode“. Stufen und Prognosen sind eigene Einordnungen.
+Score nach Hendrycks u. a. und Artificial Analysis (Progress Index), Aufgabenlängen von METR, dazu Epoch AI, Anthropic Economic Index u. a. Alle Quellen stehen auf der Seite unter „Quellen & Methode“. Stufen und Prognosen sind eigene Einordnungen. Die Scores für Roboter, Autos, Drohnen und Medizin sind eigene Schätzungen aus fünf Werten (Selbstständigkeit 40 %, der Rest je 15 %); die Daten dazu stehen in `index.html` im Block `DATA:PHYSISCH`.
 
 Eine einzige `index.html`, ohne Build-Schritt und ohne Installation: herunterladen und im Browser öffnen.
 
