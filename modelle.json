@@ -1,8 +1,21 @@
 {
- "stand": "2026-12-24",
+ "stand": "2026-12-28",
  "quelle": "https://github.com/Hiaselabs/frontierwatch",
  "hinweis": "score 0–100 wie auf der Seite. geraet: lap ≤ 14 GB, pc ≤ 28, ws ≤ 120, mac ≤ 500, srv darüber. Automatisch aus index.html erzeugt.",
  "modelle": [
+  {
+   "name": "Ling 3.3 Flash",
+   "firma": "inclusionAI (Ant Group)",
+   "datum": "2026-12-25",
+   "offen": "ja",
+   "gb_4bit": 326,
+   "geraet": "mac",
+   "parameter": "560 Mrd. (25 Mrd. aktiv)",
+   "preis": [
+    0.35,
+    1.4
+   ]
+  },
   {
    "name": "Claude Opus 5.6",
    "firma": "Anthropic",
@@ -32,6 +45,8 @@
    "firma": "Moonshot AI",
    "datum": "2026-12-21",
    "offen": "angekündigt",
+   "score": 73.2,
+   "pi": 335.9,
    "preis": [
     0.3,
     1.2
@@ -190,8 +205,8 @@
    "firma": "Zhipu (Z.ai)",
    "datum": "2026-11-23",
    "offen": "ja",
-   "score": 71.7,
-   "pi": 329.7,
+   "score": 71.5,
+   "pi": 329,
    "index_v5": 42,
    "gb_4bit": 377,
    "geraet": "mac",
@@ -464,8 +479,8 @@
    "firma": "Xiaomi",
    "datum": "2026-09-22",
    "offen": "ja",
-   "score": 69.1,
-   "pi": 319,
+   "score": 68.9,
+   "pi": 318,
    "index_v5": 30,
    "gb_4bit": 560,
    "geraet": "srv",
