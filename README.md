@@ -10,6 +10,7 @@ Ein Lagebild für Frontier-KI auf einer einzigen Seite: Welche Modelle gerade vo
 - **Autonomes Fahren** – Robotaxis, Lkw und Assistenzsysteme: Score 0–100, Flotten, Level, Kosten, Lage in Deutschland, Prognose bis 2035 und Vergleich mit dem eigenen Auto.
 - **Offline** – welche offenen Modelle auf Laptop, PC, Workstation, Mac Studio oder Server laufen und wie weit sie hinter der Spitze liegen.
 - **Arbeit** und **Aufsicht** – wo KI in Berufen schon eingesetzt wird und wie weit die Kontrolle ist (Vergleich mit der Atom-Ära).
+- **Eine Sekunde KI** – Schätzfrage mit 3D-Animation zum Scrollen: Wie viel Papier füllen die Rechnungen, die ein KI-Cluster in einer Sekunde schafft? Haus, Olympiabecken, Stadion, Manhattan und München im echten Maßstab. Idee nach dem Video „Why AI Chips Cost $35,000 EACH!“ von Branch Education, selbst gezeichnet und nachgerechnet. Der Code steht am Ende von `index.html` und braucht keine Bibliothek.
 - Unter „Mehr“: Drohnen & Lieferroboter, Medizin & Forschung, Rechenleistung, Engpässe, Störungen, Was-wäre-wenn-Simulator, Preise, Ausblick, Quellen & Methode.
 
 ## Daten
